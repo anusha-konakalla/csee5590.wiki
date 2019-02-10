@@ -1,1 +1,1 @@
-Welcome to the csee5590 wiki!
+![github ip](C:\Users\user\Documents\GitHub\csee5590\ICP3\DOCUMENTATION\github ip.png)
